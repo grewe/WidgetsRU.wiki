@@ -1,5 +1,5 @@
 Welcome to the WidgetsRU wiki!
-
+![csueb logo](https://github.com/grewe/WidgetsRU/blob/main/images/1200px-CSUEB.svg.png)
 
 # Section 1
 
